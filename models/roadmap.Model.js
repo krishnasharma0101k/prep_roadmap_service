@@ -28,7 +28,7 @@ const moduleSchema = new mongoose.Schema({
         default: ""
     },
 
-    articale: {
+    article: {
         type: String,
         default: ""
     }
